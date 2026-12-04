@@ -15,7 +15,7 @@
     "dotenv": "^16.4.5"
   },
   "devDependencies": {
-    "cross-env": "^7.0.3",
+    "cross-env": "^10.1.0",
     "eslint": "^10.2.0"
   },
   "engines": {
